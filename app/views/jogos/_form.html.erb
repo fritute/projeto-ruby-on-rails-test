@@ -1,0 +1,97 @@
+<%= form_with(model: jogo) do |form| %>
+  <% if jogo.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(jogo.errors.count, "error") %> prohibited this jogo from being saved:</h2>
+
+      <ul>
+        <% jogo.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.label :nome, style: "display: block" %>
+    <%= form.text_field :nome %>
+  </div>
+
+  <div>
+    <%= form.label :string, style: "display: block" %>
+    <%= form.text_field :string %>
+  </div>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.label :genero, style: "display: block" %>
+    <%= form.text_field :genero %>
+  </div>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.label :plataforma, style: "display: block" %>
+    <%= form.text_field :plataforma %>
+  </div>
+
+  <div>
+    <%= form.label :string, style: "display: block" %>
+    <%= form.text_field :string %>
+  </div>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.label :ano-lancamento, style: "display: block" %>
+    <%= form.number_field :ano-lancamento %>
+  </div>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.label :preco, style: "display: block" %>
+    <%= form.text_field :preco %>
+  </div>
+
+  <div>
+    <%= form.label :decimal, style: "display: block" %>
+    <%= form.text_field :decimal %>
+  </div>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.label :desenvolvedora, style: "display: block" %>
+    <%= form.text_field :desenvolvedora %>
+  </div>
+
+  <div>
+    <%= form.label :\, style: "display: block" %>
+    <%= form.text_field :\ %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>
